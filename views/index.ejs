@@ -1,0 +1,20 @@
+<%- include('header') %>
+<link rel="stylesheet" href="/public/index_style.css">
+<% messages.forEach(msg => { %>
+<div class="message">
+    
+    <a href="/open/<%= msg.id %>" class="open-btn">Open</a>
+    
+    <dl>
+        <dt><%= msg.text %>
+            <dd>
+                <%= msg.author %>---
+                <%= new Date(msg.date).toLocaleString() %>
+            </dd>
+        </dt>
+    </dl>
+
+</div>
+<% }); %>
+
+<%- include('footer')  %>

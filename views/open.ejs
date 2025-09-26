@@ -1,0 +1,18 @@
+<%- include('header') %>
+<link rel="stylesheet" href="/public/open_style.css">
+<div class="message"> 
+    
+    <a href="/" class="open-btn">Back</a>
+    
+    <dl>
+        <dt><%= message.text %>
+            <dd>
+                <%= message.author %>---
+                <%= new Date(message.date).toLocaleString() %>
+            </dd>
+        </dt>
+    </dl>
+
+</div>
+
+<%- include('footer')  %>
